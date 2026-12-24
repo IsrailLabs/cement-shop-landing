@@ -1,0 +1,1594 @@
+[
+  {
+    "id": "prod-nuvoco-001",
+    "category": "cement",
+    "brand": "Nuvoco Vistas",
+    "title": "Nuvoco Cement",
+    "description": "High-strength cement built for durable concrete and masonry work.",
+    "features": [
+      "High compressive strength",
+      "Crack-resistant finish",
+      "Smooth workability",
+      "Better moisture protection",
+      "Faster setting time"
+    ],
+    "cementType": "PPC",
+    "grade": null,
+    "bagWeightKg": 50,
+    "price": {
+      "amount": 350,
+      "currency": "INR",
+      "unit": "per_bag"
+    },
+    "recommended": true,
+    "recommendedFor": [
+      "Foundations",
+      "Columns and beams",
+      "Roof slabs",
+      "Plastering and brickwork"
+    ],
+    "rating": 4.5,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfFItc0ZIEHw9PGxUOhPHSf07ldipwOfJpgJlZ4JpWprrlEspLtUUQASP9&s=10",
+    "tags": [
+      "recommended",
+      "construction",
+      "50kg-bag"
+    ]
+  },
+  {
+    "id": "prod-cement-002",
+    "category": "cement",
+    "brand": "UltraTech",
+    "title": "UltraTech PPC Cement",
+    "description": "General-purpose Portland Pozzolana Cement for suitable concrete and masonry work.",
+    "features": [
+      "Check the bag label for applicable IS specification",
+      "Store in a dry covered area",
+      "Follow the recommended water-cement ratio and curing practice"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_bag"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "cement",
+      "ppc",
+      "50kg-bag"
+    ],
+    "cementType": "PPC",
+    "grade": null,
+    "bagWeightKg": 50,
+    "recommendedFor": [
+      "Concrete work",
+      "Masonry",
+      "Plastering"
+    ]
+  },
+  {
+    "id": "prod-cement-003",
+    "category": "cement",
+    "brand": "UltraTech",
+    "title": "UltraTech OPC 43 Grade Cement",
+    "description": "Ordinary Portland Cement, 43 grade, for applications specified by the project engineer.",
+    "features": [
+      "Check the bag label for applicable IS specification",
+      "Store in a dry covered area",
+      "Follow the recommended water-cement ratio and curing practice"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_bag"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "cement",
+      "opc",
+      "50kg-bag"
+    ],
+    "cementType": "OPC",
+    "grade": null,
+    "bagWeightKg": 50,
+    "recommendedFor": [
+      "Concrete work",
+      "Masonry",
+      "Plastering"
+    ]
+  },
+  {
+    "id": "prod-cement-004",
+    "category": "cement",
+    "brand": "UltraTech",
+    "title": "UltraTech OPC 53 Grade Cement",
+    "description": "Ordinary Portland Cement, 53 grade, for engineered structural concrete applications.",
+    "features": [
+      "Check the bag label for applicable IS specification",
+      "Store in a dry covered area",
+      "Follow the recommended water-cement ratio and curing practice"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_bag"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "cement",
+      "opc",
+      "50kg-bag"
+    ],
+    "cementType": "OPC",
+    "grade": null,
+    "bagWeightKg": 50,
+    "recommendedFor": [
+      "Concrete work",
+      "Masonry",
+      "Plastering"
+    ]
+  },
+  {
+    "id": "prod-cement-005",
+    "category": "cement",
+    "brand": "ACC",
+    "title": "ACC Gold Cement",
+    "description": "Cement product for general construction; confirm the exact variant and specification on the bag.",
+    "features": [
+      "Check the bag label for applicable IS specification",
+      "Store in a dry covered area",
+      "Follow the recommended water-cement ratio and curing practice"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_bag"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "cement",
+      "ppc",
+      "50kg-bag"
+    ],
+    "cementType": "PPC",
+    "grade": null,
+    "bagWeightKg": 50,
+    "recommendedFor": [
+      "Concrete work",
+      "Masonry",
+      "Plastering"
+    ]
+  },
+  {
+    "id": "prod-cement-006",
+    "category": "cement",
+    "brand": "ACC",
+    "title": "ACC Suraksha Cement",
+    "description": "Cement for construction and masonry applications as per manufacturer instructions.",
+    "features": [
+      "Check the bag label for applicable IS specification",
+      "Store in a dry covered area",
+      "Follow the recommended water-cement ratio and curing practice"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_bag"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "cement",
+      "ppc",
+      "50kg-bag"
+    ],
+    "cementType": "PPC",
+    "grade": null,
+    "bagWeightKg": 50,
+    "recommendedFor": [
+      "Concrete work",
+      "Masonry",
+      "Plastering"
+    ]
+  },
+  {
+    "id": "prod-cement-007",
+    "category": "cement",
+    "brand": "Ambuja",
+    "title": "Ambuja PPC Cement",
+    "description": "Pozzolana cement for suitable concrete, masonry and plastering applications.",
+    "features": [
+      "Check the bag label for applicable IS specification",
+      "Store in a dry covered area",
+      "Follow the recommended water-cement ratio and curing practice"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_bag"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "cement",
+      "ppc",
+      "50kg-bag"
+    ],
+    "cementType": "PPC",
+    "grade": null,
+    "bagWeightKg": 50,
+    "recommendedFor": [
+      "Concrete work",
+      "Masonry",
+      "Plastering"
+    ]
+  },
+  {
+    "id": "prod-cement-008",
+    "category": "cement",
+    "brand": "Shree Cement",
+    "title": "Bangur PPC Cement",
+    "description": "PPC cement for general construction applications; check current product specification.",
+    "features": [
+      "Check the bag label for applicable IS specification",
+      "Store in a dry covered area",
+      "Follow the recommended water-cement ratio and curing practice"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_bag"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "cement",
+      "ppc",
+      "50kg-bag"
+    ],
+    "cementType": "PPC",
+    "grade": null,
+    "bagWeightKg": 50,
+    "recommendedFor": [
+      "Concrete work",
+      "Masonry",
+      "Plastering"
+    ]
+  },
+  {
+    "id": "prod-cement-009",
+    "category": "cement",
+    "brand": "Dalmia",
+    "title": "Dalmia PPC Cement",
+    "description": "Pozzolana cement for suitable building and masonry applications.",
+    "features": [
+      "Check the bag label for applicable IS specification",
+      "Store in a dry covered area",
+      "Follow the recommended water-cement ratio and curing practice"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_bag"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "cement",
+      "ppc",
+      "50kg-bag"
+    ],
+    "cementType": "PPC",
+    "grade": null,
+    "bagWeightKg": 50,
+    "recommendedFor": [
+      "Concrete work",
+      "Masonry",
+      "Plastering"
+    ]
+  },
+  {
+    "id": "prod-cement-010",
+    "category": "cement",
+    "brand": "JK Cement",
+    "title": "JK Super Cement",
+    "description": "Cement for general construction work; verify grade and variant before ordering.",
+    "features": [
+      "Check the bag label for applicable IS specification",
+      "Store in a dry covered area",
+      "Follow the recommended water-cement ratio and curing practice"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_bag"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "cement",
+      "ppc",
+      "50kg-bag"
+    ],
+    "cementType": "PPC",
+    "grade": null,
+    "bagWeightKg": 50,
+    "recommendedFor": [
+      "Concrete work",
+      "Masonry",
+      "Plastering"
+    ]
+  },
+  {
+    "id": "prod-cement-011",
+    "category": "cement",
+    "brand": "Ramco",
+    "title": "Ramco PPC Cement",
+    "description": "PPC cement for concrete and masonry applications as specified.",
+    "features": [
+      "Check the bag label for applicable IS specification",
+      "Store in a dry covered area",
+      "Follow the recommended water-cement ratio and curing practice"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_bag"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "cement",
+      "ppc",
+      "50kg-bag"
+    ],
+    "cementType": "PPC",
+    "grade": null,
+    "bagWeightKg": 50,
+    "recommendedFor": [
+      "Concrete work",
+      "Masonry",
+      "Plastering"
+    ]
+  },
+  {
+    "id": "prod-cement-012",
+    "category": "cement",
+    "brand": "Birla",
+    "title": "MP Birla PPC Cement",
+    "description": "Pozzolana cement for general construction applications.",
+    "features": [
+      "Check the bag label for applicable IS specification",
+      "Store in a dry covered area",
+      "Follow the recommended water-cement ratio and curing practice"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_bag"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "cement",
+      "ppc",
+      "50kg-bag"
+    ],
+    "cementType": "PPC",
+    "grade": null,
+    "bagWeightKg": 50,
+    "recommendedFor": [
+      "Concrete work",
+      "Masonry",
+      "Plastering"
+    ]
+  },
+  {
+    "id": "prod-cement-013",
+    "category": "cement",
+    "brand": "Nuvoco Vistas",
+    "title": "Nuvoco Concreto Cement",
+    "description": "Nuvoco cement variant; confirm product type, grade and intended use with the manufacturer.",
+    "features": [
+      "Check the bag label for applicable IS specification",
+      "Store in a dry covered area",
+      "Follow the recommended water-cement ratio and curing practice"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_bag"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "cement",
+      "ppc",
+      "50kg-bag"
+    ],
+    "cementType": "PPC",
+    "grade": null,
+    "bagWeightKg": 50,
+    "recommendedFor": [
+      "Concrete work",
+      "Masonry",
+      "Plastering"
+    ]
+  },
+  {
+    "id": "prod-cement-014",
+    "category": "cement",
+    "brand": "Wonder Cement",
+    "title": "Wonder PPC Cement",
+    "description": "PPC cement for suitable building and construction work.",
+    "features": [
+      "Check the bag label for applicable IS specification",
+      "Store in a dry covered area",
+      "Follow the recommended water-cement ratio and curing practice"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_bag"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "cement",
+      "ppc",
+      "50kg-bag"
+    ],
+    "cementType": "PPC",
+    "grade": null,
+    "bagWeightKg": 50,
+    "recommendedFor": [
+      "Concrete work",
+      "Masonry",
+      "Plastering"
+    ]
+  },
+  {
+    "id": "prod-steel-015",
+    "category": "steel",
+    "brand": "Various Brands",
+    "title": "TMT Steel Bar 8mm",
+    "description": "TMT reinforcement bar for applications specified in structural drawings.",
+    "features": [
+      "Confirm material grade and dimensions before purchase",
+      "Check for visible damage or corrosion",
+      "Use according to the approved design or fabrication specification"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_kg"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "steel",
+      "construction",
+      "metal"
+    ],
+    "steelType": "TMT",
+    "size": "8 mm"
+  },
+  {
+    "id": "prod-steel-016",
+    "category": "steel",
+    "brand": "Various Brands",
+    "title": "TMT Steel Bar 10mm",
+    "description": "TMT reinforcement bar for RCC work as per structural design.",
+    "features": [
+      "Confirm material grade and dimensions before purchase",
+      "Check for visible damage or corrosion",
+      "Use according to the approved design or fabrication specification"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_kg"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "steel",
+      "construction",
+      "metal"
+    ],
+    "steelType": "TMT",
+    "size": "10 mm"
+  },
+  {
+    "id": "prod-steel-017",
+    "category": "steel",
+    "brand": "Various Brands",
+    "title": "TMT Steel Bar 12mm",
+    "description": "Reinforcement bar for beams, columns and slabs where specified.",
+    "features": [
+      "Confirm material grade and dimensions before purchase",
+      "Check for visible damage or corrosion",
+      "Use according to the approved design or fabrication specification"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_kg"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "steel",
+      "construction",
+      "metal"
+    ],
+    "steelType": "TMT",
+    "size": "12 mm"
+  },
+  {
+    "id": "prod-steel-018",
+    "category": "steel",
+    "brand": "Various Brands",
+    "title": "TMT Steel Bar 16mm",
+    "description": "TMT reinforcement bar for engineered structural members.",
+    "features": [
+      "Confirm material grade and dimensions before purchase",
+      "Check for visible damage or corrosion",
+      "Use according to the approved design or fabrication specification"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_kg"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "steel",
+      "construction",
+      "metal"
+    ],
+    "steelType": "TMT",
+    "size": "16 mm"
+  },
+  {
+    "id": "prod-steel-019",
+    "category": "steel",
+    "brand": "Various Brands",
+    "title": "TMT Steel Bar 20mm",
+    "description": "Large-diameter reinforcement bar for approved RCC applications.",
+    "features": [
+      "Confirm material grade and dimensions before purchase",
+      "Check for visible damage or corrosion",
+      "Use according to the approved design or fabrication specification"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_kg"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "steel",
+      "construction",
+      "metal"
+    ],
+    "steelType": "TMT",
+    "size": "20 mm"
+  },
+  {
+    "id": "prod-steel-020",
+    "category": "steel",
+    "brand": "Various Brands",
+    "title": "TMT Steel Bar 25mm",
+    "description": "Reinforcement bar for structural applications as per approved drawings.",
+    "features": [
+      "Confirm material grade and dimensions before purchase",
+      "Check for visible damage or corrosion",
+      "Use according to the approved design or fabrication specification"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_kg"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "steel",
+      "construction",
+      "metal"
+    ],
+    "steelType": "TMT",
+    "size": "25 mm"
+  },
+  {
+    "id": "prod-steel-021",
+    "category": "steel",
+    "brand": "Various Brands",
+    "title": "Binding Wire",
+    "description": "Annealed binding wire for tying reinforcement bars.",
+    "features": [
+      "Confirm material grade and dimensions before purchase",
+      "Check for visible damage or corrosion",
+      "Use according to the approved design or fabrication specification"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_kg"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "steel",
+      "construction",
+      "metal"
+    ],
+    "steelType": "Binding wire",
+    "size": "18 gauge"
+  },
+  {
+    "id": "prod-steel-022",
+    "category": "steel",
+    "brand": "Various Brands",
+    "title": "MS Square Pipe",
+    "description": "Mild-steel square hollow sections for fabrication and framework.",
+    "features": [
+      "Confirm material grade and dimensions before purchase",
+      "Check for visible damage or corrosion",
+      "Use according to the approved design or fabrication specification"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_piece"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "steel",
+      "construction",
+      "metal"
+    ],
+    "steelType": "Structural steel",
+    "size": "Various sizes"
+  },
+  {
+    "id": "prod-steel-023",
+    "category": "steel",
+    "brand": "Various Brands",
+    "title": "MS Round Pipe",
+    "description": "Round mild-steel pipes for fabrication and general engineering use.",
+    "features": [
+      "Confirm material grade and dimensions before purchase",
+      "Check for visible damage or corrosion",
+      "Use according to the approved design or fabrication specification"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_piece"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "steel",
+      "construction",
+      "metal"
+    ],
+    "steelType": "Structural steel",
+    "size": "Various sizes"
+  },
+  {
+    "id": "prod-steel-024",
+    "category": "steel",
+    "brand": "Various Brands",
+    "title": "MS Angle",
+    "description": "Mild-steel angle sections for supports and fabrication.",
+    "features": [
+      "Confirm material grade and dimensions before purchase",
+      "Check for visible damage or corrosion",
+      "Use according to the approved design or fabrication specification"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_piece"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "steel",
+      "construction",
+      "metal"
+    ],
+    "steelType": "Structural steel",
+    "size": "Various sizes"
+  },
+  {
+    "id": "prod-steel-025",
+    "category": "steel",
+    "brand": "Various Brands",
+    "title": "GI Roofing Sheet",
+    "description": "Galvanized roofing sheet for suitable roofing and cladding applications.",
+    "features": [
+      "Confirm material grade and dimensions before purchase",
+      "Check for visible damage or corrosion",
+      "Use according to the approved design or fabrication specification"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_piece"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "steel",
+      "construction",
+      "metal"
+    ],
+    "steelType": "Structural steel",
+    "size": "Various thicknesses"
+  },
+  {
+    "id": "prod-steel-026",
+    "category": "steel",
+    "brand": "Various Brands",
+    "title": "Colour Coated Roofing Sheet",
+    "description": "Pre-painted roofing sheet; confirm coating, profile and thickness before purchase.",
+    "features": [
+      "Confirm material grade and dimensions before purchase",
+      "Check for visible damage or corrosion",
+      "Use according to the approved design or fabrication specification"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_piece"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "steel",
+      "construction",
+      "metal"
+    ],
+    "steelType": "Structural steel",
+    "size": "Various profiles"
+  },
+  {
+    "id": "prod-bricks-027",
+    "category": "bricks",
+    "brand": "Various Brands",
+    "title": "Red Clay Bricks",
+    "description": "Traditional fired-clay masonry units; confirm dimensions and strength.",
+    "features": [
+      "Check dimensions and compressive strength before use",
+      "Store on a stable and level surface",
+      "Select product thickness according to the application"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_piece"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "bricks",
+      "masonry",
+      "building-material"
+    ],
+    "size": "Standard"
+  },
+  {
+    "id": "prod-bricks-028",
+    "category": "bricks",
+    "brand": "Various Brands",
+    "title": "First Class Red Bricks",
+    "description": "Selected fired-clay bricks for quality masonry where suitable.",
+    "features": [
+      "Check dimensions and compressive strength before use",
+      "Store on a stable and level surface",
+      "Select product thickness according to the application"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_piece"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "bricks",
+      "masonry",
+      "building-material"
+    ],
+    "size": "Standard"
+  },
+  {
+    "id": "prod-bricks-029",
+    "category": "bricks",
+    "brand": "Various Brands",
+    "title": "Fly Ash Bricks",
+    "description": "Machine-made fly ash bricks for masonry construction.",
+    "features": [
+      "Check dimensions and compressive strength before use",
+      "Store on a stable and level surface",
+      "Select product thickness according to the application"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_piece"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "bricks",
+      "masonry",
+      "building-material"
+    ],
+    "size": "Standard"
+  },
+  {
+    "id": "prod-bricks-030",
+    "category": "bricks",
+    "brand": "Various Brands",
+    "title": "Solid Concrete Blocks",
+    "description": "Solid concrete masonry blocks available in specified dimensions.",
+    "features": [
+      "Check dimensions and compressive strength before use",
+      "Store on a stable and level surface",
+      "Select product thickness according to the application"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_piece"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "bricks",
+      "masonry",
+      "building-material"
+    ],
+    "size": "Standard"
+  },
+  {
+    "id": "prod-bricks-031",
+    "category": "bricks",
+    "brand": "Various Brands",
+    "title": "Hollow Concrete Blocks",
+    "description": "Hollow concrete blocks for suitable wall construction.",
+    "features": [
+      "Check dimensions and compressive strength before use",
+      "Store on a stable and level surface",
+      "Select product thickness according to the application"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_piece"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "bricks",
+      "masonry",
+      "building-material"
+    ],
+    "size": "Standard"
+  },
+  {
+    "id": "prod-bricks-032",
+    "category": "bricks",
+    "brand": "Various Brands",
+    "title": "AAC Blocks 4 inch",
+    "description": "Lightweight autoclaved aerated concrete blocks for partition walls.",
+    "features": [
+      "Check dimensions and compressive strength before use",
+      "Store on a stable and level surface",
+      "Select product thickness according to the application"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_piece"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "bricks",
+      "masonry",
+      "building-material"
+    ],
+    "size": "4 inch"
+  },
+  {
+    "id": "prod-bricks-033",
+    "category": "bricks",
+    "brand": "Various Brands",
+    "title": "AAC Blocks 6 inch",
+    "description": "AAC blocks for wall construction as per design requirements.",
+    "features": [
+      "Check dimensions and compressive strength before use",
+      "Store on a stable and level surface",
+      "Select product thickness according to the application"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_piece"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "bricks",
+      "masonry",
+      "building-material"
+    ],
+    "size": "6 inch"
+  },
+  {
+    "id": "prod-bricks-034",
+    "category": "bricks",
+    "brand": "Various Brands",
+    "title": "AAC Blocks 8 inch",
+    "description": "Thicker AAC blocks for specified wall applications.",
+    "features": [
+      "Check dimensions and compressive strength before use",
+      "Store on a stable and level surface",
+      "Select product thickness according to the application"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_piece"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "bricks",
+      "masonry",
+      "building-material"
+    ],
+    "size": "8 inch"
+  },
+  {
+    "id": "prod-bricks-035",
+    "category": "bricks",
+    "brand": "Various Brands",
+    "title": "Paver Blocks 60mm",
+    "description": "Concrete paving blocks for pedestrian and light-duty areas.",
+    "features": [
+      "Check dimensions and compressive strength before use",
+      "Store on a stable and level surface",
+      "Select product thickness according to the application"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_piece"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "bricks",
+      "masonry",
+      "building-material"
+    ],
+    "size": "60 mm"
+  },
+  {
+    "id": "prod-bricks-036",
+    "category": "bricks",
+    "brand": "Various Brands",
+    "title": "Paver Blocks 80mm",
+    "description": "Concrete paving blocks for areas designed for heavier traffic.",
+    "features": [
+      "Check dimensions and compressive strength before use",
+      "Store on a stable and level surface",
+      "Select product thickness according to the application"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_piece"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "bricks",
+      "masonry",
+      "building-material"
+    ],
+    "size": "80 mm"
+  },
+  {
+    "id": "prod-sand-037",
+    "category": "sand",
+    "brand": "Various Suppliers",
+    "title": "River Sand",
+    "description": "Natural sand for approved construction applications; verify source and cleanliness.",
+    "features": [
+      "Confirm grading and cleanliness before use",
+      "Order quantity based on site measurement",
+      "Use only for applications allowed by project specifications"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_cft"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "sand",
+      "aggregate",
+      "construction"
+    ],
+    "size": "Fine / medium"
+  },
+  {
+    "id": "prod-sand-038",
+    "category": "sand",
+    "brand": "Various Suppliers",
+    "title": "M-Sand",
+    "description": "Manufactured sand for concrete and masonry mixes where specified.",
+    "features": [
+      "Confirm grading and cleanliness before use",
+      "Order quantity based on site measurement",
+      "Use only for applications allowed by project specifications"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_cft"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "sand",
+      "aggregate",
+      "construction"
+    ],
+    "size": "Manufactured sand"
+  },
+  {
+    "id": "prod-sand-039",
+    "category": "sand",
+    "brand": "Various Suppliers",
+    "title": "Plastering Sand",
+    "description": "Fine sand selected for plastering applications.",
+    "features": [
+      "Confirm grading and cleanliness before use",
+      "Order quantity based on site measurement",
+      "Use only for applications allowed by project specifications"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_cft"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "sand",
+      "aggregate",
+      "construction"
+    ],
+    "size": "Fine"
+  },
+  {
+    "id": "prod-sand-040",
+    "category": "sand",
+    "brand": "Various Suppliers",
+    "title": "Coarse Sand",
+    "description": "Coarser sand for construction mixes as specified.",
+    "features": [
+      "Confirm grading and cleanliness before use",
+      "Order quantity based on site measurement",
+      "Use only for applications allowed by project specifications"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_cft"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "sand",
+      "aggregate",
+      "construction"
+    ],
+    "size": "Coarse"
+  },
+  {
+    "id": "prod-sand-041",
+    "category": "sand",
+    "brand": "Various Suppliers",
+    "title": "Stone Dust",
+    "description": "Fine crushed stone material for suitable bedding and construction uses.",
+    "features": [
+      "Confirm grading and cleanliness before use",
+      "Order quantity based on site measurement",
+      "Use only for applications allowed by project specifications"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_cft"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "sand",
+      "aggregate",
+      "construction"
+    ],
+    "size": "Fine aggregate"
+  },
+  {
+    "id": "prod-sand-042",
+    "category": "sand",
+    "brand": "Various Suppliers",
+    "title": "10mm Stone Aggregate",
+    "description": "Coarse aggregate for concrete mixes where specified.",
+    "features": [
+      "Confirm grading and cleanliness before use",
+      "Order quantity based on site measurement",
+      "Use only for applications allowed by project specifications"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_cft"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "sand",
+      "aggregate",
+      "construction"
+    ],
+    "size": "10 mm"
+  },
+  {
+    "id": "prod-sand-043",
+    "category": "sand",
+    "brand": "Various Suppliers",
+    "title": "20mm Stone Aggregate",
+    "description": "Crushed stone aggregate commonly used in concrete work.",
+    "features": [
+      "Confirm grading and cleanliness before use",
+      "Order quantity based on site measurement",
+      "Use only for applications allowed by project specifications"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_cft"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "sand",
+      "aggregate",
+      "construction"
+    ],
+    "size": "20 mm"
+  },
+  {
+    "id": "prod-tiles-044",
+    "category": "tiles",
+    "brand": "Various Brands",
+    "title": "Vitrified Floor Tiles",
+    "description": "Vitrified tiles for residential and commercial flooring.",
+    "features": [
+      "Check shade, calibre and batch number before installation",
+      "Confirm slip resistance for the intended location",
+      "Order extra tiles for cutting and future repairs"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_sqft"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "tiles",
+      "flooring",
+      "interior"
+    ],
+    "size": "600 x 600 mm"
+  },
+  {
+    "id": "prod-tiles-045",
+    "category": "tiles",
+    "brand": "Various Brands",
+    "title": "Double Charge Vitrified Tiles",
+    "description": "Double-charge vitrified tiles for durable floor finishes.",
+    "features": [
+      "Check shade, calibre and batch number before installation",
+      "Confirm slip resistance for the intended location",
+      "Order extra tiles for cutting and future repairs"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_sqft"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "tiles",
+      "flooring",
+      "interior"
+    ],
+    "size": "600 x 600 mm"
+  },
+  {
+    "id": "prod-tiles-046",
+    "category": "tiles",
+    "brand": "Various Brands",
+    "title": "Glazed Vitrified Tiles (GVT)",
+    "description": "Glazed vitrified tiles for contemporary floor and wall finishes.",
+    "features": [
+      "Check shade, calibre and batch number before installation",
+      "Confirm slip resistance for the intended location",
+      "Order extra tiles for cutting and future repairs"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_sqft"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "tiles",
+      "flooring",
+      "interior"
+    ],
+    "size": "600 x 1200 mm"
+  },
+  {
+    "id": "prod-tiles-047",
+    "category": "tiles",
+    "brand": "Various Brands",
+    "title": "Polished Glazed Vitrified Tiles",
+    "description": "Polished glazed vitrified tiles for interior applications.",
+    "features": [
+      "Check shade, calibre and batch number before installation",
+      "Confirm slip resistance for the intended location",
+      "Order extra tiles for cutting and future repairs"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_sqft"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "tiles",
+      "flooring",
+      "interior"
+    ],
+    "size": "600 x 1200 mm"
+  },
+  {
+    "id": "prod-tiles-048",
+    "category": "tiles",
+    "brand": "Various Brands",
+    "title": "Ceramic Wall Tiles",
+    "description": "Ceramic wall tiles for kitchens, bathrooms and interior walls.",
+    "features": [
+      "Check shade, calibre and batch number before installation",
+      "Confirm slip resistance for the intended location",
+      "Order extra tiles for cutting and future repairs"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_sqft"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "tiles",
+      "flooring",
+      "interior"
+    ],
+    "size": "300 x 450 mm"
+  },
+  {
+    "id": "prod-tiles-049",
+    "category": "tiles",
+    "brand": "Various Brands",
+    "title": "Anti-Skid Bathroom Tiles",
+    "description": "Textured tiles for suitable wet-area flooring.",
+    "features": [
+      "Check shade, calibre and batch number before installation",
+      "Confirm slip resistance for the intended location",
+      "Order extra tiles for cutting and future repairs"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_sqft"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "tiles",
+      "flooring",
+      "interior"
+    ],
+    "size": "300 x 300 mm"
+  },
+  {
+    "id": "prod-tiles-050",
+    "category": "tiles",
+    "brand": "Various Brands",
+    "title": "Outdoor Floor Tiles",
+    "description": "Outdoor tiles with a finish selected for exterior use.",
+    "features": [
+      "Check shade, calibre and batch number before installation",
+      "Confirm slip resistance for the intended location",
+      "Order extra tiles for cutting and future repairs"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_sqft"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "tiles",
+      "flooring",
+      "interior"
+    ],
+    "size": "400 x 400 mm"
+  },
+  {
+    "id": "prod-tiles-051",
+    "category": "tiles",
+    "brand": "Various Brands",
+    "title": "Wood Finish Tiles",
+    "description": "Wood-look tiles for decorative interior floors and walls.",
+    "features": [
+      "Check shade, calibre and batch number before installation",
+      "Confirm slip resistance for the intended location",
+      "Order extra tiles for cutting and future repairs"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": "INR",
+      "unit": "per_sqft"
+    },
+    "recommended": false,
+    "rating": null,
+    "reviewCount": 0,
+    "inStock": true,
+    "minOrderQty": 1,
+    "imageUrl": "",
+    "tags": [
+      "tiles",
+      "flooring",
+      "interior"
+    ],
+    "size": "600 x 1200 mm"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cement",
+    "title": "Cement",
+    "description": "Build a strong foundation",
+    "icon": "bi-building",
+    "imageUrl": "/images/categories/cement.jpg",
+    "featured": true
+  },
+  {
+    "id": "steel",
+    "title": "Steel",
+    "description": "Strength for every structure",
+    "icon": "bi-grid-3x3",
+    "imageUrl": "/images/categories/steel.jpg",
+    "featured": true
+  },
+  {
+    "id": "bricks",
+    "title": "Bricks",
+    "description": "Quality masonry materials",
+    "icon": "bi-bricks",
+    "imageUrl": "/images/categories/bricks.jpg",
+    "featured": true
+  },
+  {
+    "id": "sand",
+    "title": "Sand",
+    "description": "Essential construction materials",
+    "icon": "bi-layers",
+    "imageUrl": "/images/categories/sand.jpg",
+    "featured": true
+  },
+  {
+    "id": "tiles",
+    "title": "Tiles",
+    "description": "Finishing with style",
+    "icon": "bi-square",
+    "imageUrl": "/images/categories/tiles.jpg",
+    "featured": false
+  }
+]
