@@ -24,31 +24,39 @@ import categoriesData from "../data/categories.json";
 
 const WHATSAPP_NUMBER = "917700849894";
 
-type Product = {
+
+interface Product {
   id: string;
   category: string;
   brand: string;
   title: string;
   description: string;
-  imageUrl?: string;
-  features?: string[];
-  tags?: string[];
-  recommended?: boolean;
-  rating?: number;
-  reviewCount?: number;
-  inStock?: boolean;
-  minOrderQty?: number;
+  features: string[];
+
+  rating?: number | null;
+  reviewCount?: number | null;
+
   price?: {
-    amount: number;
-    currency: string;
-    unit: string;
+    amount?: number | null;
+    currency?: string;
+    unit?: string;
   };
+
+  minOrderQty?: number;
+  inStock?: boolean;
+  recommended?: boolean;
+
+  imageUrl?: string;
+  tags?: string[];
+
   cementType?: string;
-  grade?: string;
+  grade?: string | null;
   bagWeightKg?: number;
+
   steelType?: string;
   size?: string;
-};
+}
+
 
 type Category = {
   id: string;
@@ -57,7 +65,7 @@ type Category = {
 
 type ViewMode = "grid" | "list";
 
-const products = productsData as Product[];
+const products = productsData as unknown as Product[];
 const categories = categoriesData as Category[];
 
 /* --------------------------------
@@ -121,16 +129,19 @@ function ProductCard({
   const [quantity, setQuantity] = useState(
     Math.max(1, product.minOrderQty || 1)
   );
+  const priceAmount = Number(product.price?.amount ?? 0);
+
+const priceUnit = getUnit(product.price?.unit ?? "");
 
   const minimumQty = Math.max(1, product.minOrderQty || 1);
   const specifications = getSpecifications(product);
 
   const productLink =
     `${window.location.origin}/product/${product.id}`;
-
+  const amount = Number(product.price?.amount ?? 0);
   const estimatedAmount =
-    product.price?.amount && product.price.amount > 0
-      ? product.price.amount * quantity
+    amount && amount > 0
+      ? amount * quantity
       : null;
 
   const handleOrderSubmit = (e: FormEvent<HTMLFormElement>) => {
@@ -288,9 +299,9 @@ function ProductCard({
                   {formatPrice(product)}
                 </p>
 
-                {product.price?.amount > 0 && (
+                {priceAmount > 0 && (
                   <p className="text-[10px] text-foreground-secondary">
-                    Per {getUnit(product.price.unit)}
+                    Per {getUnit(priceUnit)}
                   </p>
                 )}
               </div>
