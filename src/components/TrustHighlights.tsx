@@ -39,7 +39,7 @@ const highlights = [
 ];
 
 export default function TrustHighlights() {
-  const shopAddress = "Your Shop Address, Patna, Bihar, India";
+  const shopAddress = "Chirudih, Balgo More, Giridih";
 
   return (
     <section className="relative overflow-hidden bg-surface py-16 sm:py-20">
@@ -50,7 +50,7 @@ export default function TrustHighlights() {
           <div className="max-w-xl">
             <span className="mb-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-brand">
               <span className="h-px w-7 bg-brand" />
-              The Ali Advantage
+              The Ali Cement Advantage
             </span>
 
             <h2 className="text-3xl font-black tracking-tight text-foreground sm:text-4xl">
@@ -122,16 +122,12 @@ export default function TrustHighlights() {
 
                 <div className="min-w-0">
                   <span className="text-xs font-bold uppercase tracking-[0.18em] text-brand">
-                    Visit Our Store
+                    Visit Our Shop
                   </span>
 
                   <h3 className="mt-2 text-xl font-black text-foreground sm:text-2xl">
                     Find Us at ALI CEMENT HOUSE
                   </h3>
-
-                  <p className="mt-3 max-w-lg text-sm leading-7 text-foreground-secondary">
-                    {shopAddress}
-                  </p>
 
                   <a
                     href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(shopAddress)}`}
@@ -157,7 +153,7 @@ export default function TrustHighlights() {
                     Store Location
                   </p>
                   <p className="mt-1 text-sm font-bold text-foreground">
-                    Chirudih, Balgo More, Giridih
+                    {shopAddress}
                   </p>
                 </div>
               </div>

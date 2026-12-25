@@ -1,8 +1,8 @@
 
 import { ArrowUpRight, MapPin, Phone, MessageCircle } from "lucide-react";
 
-const WHATSAPP_NUMBER = "91XXXXXXXXXX";
-const PHONE_NUMBER = "+91 XXXXXXXXXX";
+const WHATSAPP_NUMBER = "+917700849894";
+const PHONE_NUMBER = "+91 9939509705";
 
 const links = [
   { name: "Home", href: "#home" },
@@ -109,7 +109,7 @@ export default function Footer() {
                     Visit Our Store
                   </p>
                   <p className="mt-1 text-sm leading-6 text-foreground-secondary">
-                    Add your shop address here
+                    Chirudih, Balgo More, Giridih
                   </p>
                 </div>
               </div>
@@ -119,7 +119,7 @@ export default function Footer() {
                 className="flex items-center gap-3 text-sm text-foreground-secondary transition hover:text-brand"
               >
                 <Phone size={18} className="text-brand" />
-                {PHONE_NUMBER}
+              Call Us
               </a>
 
               <a

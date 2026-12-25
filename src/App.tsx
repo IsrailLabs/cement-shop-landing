@@ -1,30 +1,20 @@
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from "./pages/Home";
+import Products from "./pages/ProductsPage";
 import Header from "./components/Header";
-import Hero from "./components/Hero";
-import Products from "./components/Products";
-import Testimonials from "./components/Testimonials";
-import TrustHighlights from "./components/TrustHighlights";
-import About from "./components/About";
-import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
-function App() {
+export default function App() {
   return (
-    <>
+    <BrowserRouter>
       <Header />
-      <main>
-        <Hero />
-        <TrustHighlights />
-        <Products />
-        <About />
-        <Testimonials />
-        <Contact />
-        <Footer />
-        
-      
-      </main>
-      {/* Your homepage sections */}
-    </>
+
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/products" element={<Products />} />
+      </Routes>
+
+      <Footer />
+    </BrowserRouter>
   );
 }
-
-export default App;

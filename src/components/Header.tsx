@@ -14,7 +14,7 @@ import {
 import { useTheme } from "../hooks/useTheme";
 
 const navLinks = [
-  { label: "Home", href: "#home" },
+  { label: "Home", href: "#hero" },
   { label: "Products", href: "#products" },
   { label: "Categories", href: "#categories" },
   { label: "About", href: "#about" },

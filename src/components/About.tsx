@@ -17,25 +17,28 @@ type Owner = {
   name: string;
   role: string;
   image: string;
+  contact: string;
 };
 
 const initialOwners: Owner[] = [
   {
     id: 1,
-    name: "Owner 1",
+    name: "Ali Asgar Ansari",
     role: "Founder & Business Owner",
-    image: "/image/owner1.jpeg",
+    image: "/image/ali_asgar_pic.jpg",
+    contact : "+91 9939509705"
   },
   {
     id: 2,
-    name: "Owner 2",
-    role: "Business Owner",
-    image: "/image/owner2.jpeg",
+    name: "Saklen Ansari",
+    role: "Founder & Business Owner",
+    image: "/image/saklen_img.jpg",
+    contact: "+91 7700849894"
   },
 ];
 
-const CONTACT_NUMBER = "+91 XXXXX XXXXX";
-const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+const CONTACT_NUMBER = "+91 9939509705";
+const WHATSAPP_NUMBER = "+917700849894";
 
 export default function About() {
   const [owners, setOwners] = useState(initialOwners);
@@ -78,8 +81,8 @@ export default function About() {
               </span>
 
               <h2 className="mt-3 text-2xl font-black text-foreground sm:text-3xl">
-                The Faces Behind
-                <span className="text-brand"> Our Business.</span>
+                Business Card Of The
+                <span className="text-brand"> Owner.</span>
               </h2>
             </div>
 
@@ -192,8 +195,8 @@ export default function About() {
                           </p>
 
                           <div className="mt-5 flex items-center gap-2 border-t border-white/20 pt-4 text-[10px] font-semibold uppercase tracking-wider text-white/80">
-                            <MapPin size={13} />
-                            Patna, Bihar
+                            <Phone size={13} />
+                            {owner.contact}
                           </div>
                         </div>
 
@@ -306,7 +309,7 @@ export default function About() {
                   Visit Our Store
                 </p>
                 <p className="mt-1 text-sm font-bold text-foreground">
-                  Patna, Bihar, India
+                  Chirudih, Balgo More, Giridih
                 </p>
                 <p className="mt-1 text-xs text-foreground-secondary">
                   Your local construction material partner

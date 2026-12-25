@@ -23,7 +23,7 @@ import autoTable from "jspdf-autotable";
 import productsData from "../data/products.json";
 import categoriesData from "../data/categories.json";
 
-const WHATSAPP_NUMBER = "918102654278";
+const WHATSAPP_NUMBER = "+917700849894";
 
 type Product = {
   id: string;

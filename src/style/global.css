@@ -1,0 +1,51 @@
+
+/* Product enquiry button */
+
+.product-enquire-btn {
+  position: relative;
+  isolation: isolate;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Light theme */
+
+[data-theme="light"] .product-enquire-btn {
+  background: var(--color-brand);
+  color: #ffffff;
+  border-color: transparent;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+[data-theme="light"] .product-enquire-btn:hover {
+  filter: brightness(1.08);
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.13);
+}
+
+/* Dark theme */
+
+[data-theme="dark"] .product-enquire-btn {
+  background: var(--color-brand);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+}
+
+[data-theme="dark"] .product-enquire-btn:hover {
+  filter: brightness(1.15);
+  box-shadow: 0 7px 24px rgba(0, 0, 0, 0.35);
+}
+
+/* Focus accessibility */
+
+.product-enquire-btn:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 3px;
+}
+
+/* Disabled button */
+
+.product-enquire-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}

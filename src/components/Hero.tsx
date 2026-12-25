@@ -29,7 +29,7 @@ const trustItems = [
 
 export default function Hero() {
   return (
-    <section className="relative isolate overflow-hidden bg-background">
+    <section id="hero" className="relative isolate overflow-hidden bg-background">
       <div className="relative min-h-[780px] lg:min-h-[850px]">
 
         {/* Storefront image */}
